@@ -1,0 +1,7 @@
+feature_set,iteration,model,accuracy,accuracy_std,roc_auc,roc_auc_std
+Set A (Nuevo Negocio),0. Benchmark (Dummy most_frequent),Dummy (most_frequent),0.5058,0.0002,0.5000,0.0000
+Set A (Nuevo Negocio),1. Mejor modelo con parámetros por defecto (M2),HistGradientBoosting,0.6550,0.0057,0.7127,0.0111
+Set A (Nuevo Negocio),2. Mejor modelo ajustado (M3),HistGradientBoosting,0.6601,0.0060,0.7195,0.0123
+Set B (Modelo Completo),0. Benchmark (Dummy most_frequent),Dummy (most_frequent),0.5058,0.0002,0.5000,0.0000
+Set B (Modelo Completo),1. Mejor modelo con parámetros por defecto (M2),HistGradientBoosting,0.6630,0.0077,0.7260,0.0091
+Set B (Modelo Completo),2. Mejor modelo ajustado (M3),HistGradientBoosting,0.6661,0.0070,0.7336,0.0076

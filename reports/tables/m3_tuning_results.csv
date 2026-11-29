@@ -1,0 +1,7 @@
+feature_set,model,default_roc_auc,tuned_roc_auc,tuned_roc_auc_std,default_accuracy,tuned_accuracy,tuned_accuracy_std,tuned_f1,p_vs_default_auc,p_vs_benchmark_acc,best_params
+Set A (Nuevo Negocio),Logistic Regression,0.6897,0.6897,0.0145,0.6382,0.6375,0.0133,0.6430,0.6885,0.0000,"{""C"": 0.4205156450913872}"
+Set A (Nuevo Negocio),Random Forest,0.7077,0.7116,0.0131,0.6439,0.6498,0.0126,0.6605,0.0385,0.0000,"{""n_estimators"": 500, ""min_samples_leaf"": 5, ""max_features"": ""sqrt"", ""max_depth"": 30}"
+Set A (Nuevo Negocio),HistGradientBoosting,0.7127,0.7195,0.0123,0.6550,0.6601,0.0060,0.6664,0.0076,0.0000,"{""min_samples_leaf"": 50, ""max_leaf_nodes"": 15, ""max_iter"": 100, ""learning_rate"": 0.1, ""l2_regularization"": 0.1}"
+Set B (Modelo Completo),Logistic Regression,0.6962,0.6963,0.0114,0.6399,0.6410,0.0104,0.6483,0.1846,0.0000,"{""C"": 0.4205156450913872}"
+Set B (Modelo Completo),Random Forest,0.7251,0.7265,0.0100,0.6624,0.6611,0.0117,0.6740,0.1711,0.0000,"{""n_estimators"": 500, ""min_samples_leaf"": 5, ""max_features"": ""sqrt"", ""max_depth"": 30}"
+Set B (Modelo Completo),HistGradientBoosting,0.7260,0.7336,0.0076,0.6630,0.6661,0.0070,0.6742,0.0018,0.0000,"{""min_samples_leaf"": 50, ""max_leaf_nodes"": 15, ""max_iter"": 100, ""learning_rate"": 0.1, ""l2_regularization"": 0.1}"

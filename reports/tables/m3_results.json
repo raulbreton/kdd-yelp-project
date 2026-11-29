@@ -1,0 +1,142 @@
+{
+  "n_train": 8000,
+  "n_test": 2000,
+  "cv": "StratifiedGroupKFold(5) por name_clean",
+  "n_iter_random_search": 20,
+  "test_results": [
+    {
+      "feature_set": "Set A (Nuevo Negocio)",
+      "model": "HistGradientBoostingClassifier",
+      "accuracy": 0.6555,
+      "precision": 0.660377358490566,
+      "recall": 0.6571146245059288,
+      "f1": 0.6587419514611194,
+      "roc_auc": 0.70992572930502,
+      "accuracy_unseen_chains": 0.644919168591224,
+      "accuracy_seen_chains": 0.7238805970149254
+    },
+    {
+      "feature_set": "Set B (Modelo Completo)",
+      "model": "HistGradientBoostingClassifier",
+      "accuracy": 0.6595,
+      "precision": 0.6627335299901671,
+      "recall": 0.66600790513834,
+      "f1": 0.6643666830951207,
+      "roc_auc": 0.7190625450064809,
+      "accuracy_unseen_chains": 0.6443418013856813,
+      "accuracy_seen_chains": 0.7574626865671642
+    }
+  ],
+  "test_auc_diff_setB_minus_setA": {
+    "mean": 0.009185963950406278,
+    "ci95_low": -0.001558713127598349,
+    "ci95_high": 0.020109867953099308
+  },
+  "test_unseen_chain_rows": 1732,
+  "top_importances": {
+    "set_a": [
+      {
+        "feature": "hours_days_count",
+        "importance_mean": 0.06531210494311182,
+        "importance_std": 0.0060952785692541
+      },
+      {
+        "feature": "has_hours",
+        "importance_mean": 0.03318927925621294,
+        "importance_std": 0.0037612296924151114
+      },
+      {
+        "feature": "price_range_missing",
+        "importance_mean": 0.03089754924709164,
+        "importance_std": 0.004774303381803991
+      },
+      {
+        "feature": "cat_food",
+        "importance_mean": 0.013955409578979384,
+        "importance_std": 0.004203971825156249
+      },
+      {
+        "feature": "parking_any_yes",
+        "importance_mean": 0.013768282632699158,
+        "importance_std": 0.004450207281762713
+      },
+      {
+        "feature": "delivery_missing",
+        "importance_mean": 0.011219815653454179,
+        "importance_std": 0.001460067609206167
+      },
+      {
+        "feature": "longitude",
+        "importance_mean": 0.011176559424557165,
+        "importance_std": 0.002369321368454212
+      },
+      {
+        "feature": "has_attributes",
+        "importance_mean": 0.00975365452625183,
+        "importance_std": 0.0016077598569829365
+      },
+      {
+        "feature": "hours_0_0_count",
+        "importance_mean": 0.009506668960330334,
+        "importance_std": 0.0022049438657462477
+      },
+      {
+        "feature": "delivery_true",
+        "importance_mean": 0.006360215871085484,
+        "importance_std": 0.002247622672037376
+      }
+    ],
+    "set_b": [
+      {
+        "feature": "hours_days_count",
+        "importance_mean": 0.0591187130946856,
+        "importance_std": 0.006326943767140145
+      },
+      {
+        "feature": "has_hours",
+        "importance_mean": 0.03176192371701523,
+        "importance_std": 0.003817852614735854
+      },
+      {
+        "feature": "log_review_count",
+        "importance_mean": 0.02529239210446301,
+        "importance_std": 0.004619976319646136
+      },
+      {
+        "feature": "price_range_missing",
+        "importance_mean": 0.025097764078027208,
+        "importance_std": 0.003395985812192533
+      },
+      {
+        "feature": "delivery_true",
+        "importance_mean": 0.015353410891168318,
+        "importance_std": 0.0031738532849495834
+      },
+      {
+        "feature": "parking_any_yes",
+        "importance_mean": 0.010666485973980233,
+        "importance_std": 0.004126108942414794
+      },
+      {
+        "feature": "cat_food",
+        "importance_mean": 0.01016186330831641,
+        "importance_std": 0.003945930147908824
+      },
+      {
+        "feature": "has_attributes",
+        "importance_mean": 0.008941537581411729,
+        "importance_std": 0.0014999217140276384
+      },
+      {
+        "feature": "is_open",
+        "importance_mean": 0.008542630138740015,
+        "importance_std": 0.0025865607196856725
+      },
+      {
+        "feature": "longitude",
+        "importance_mean": 0.006913795586564453,
+        "importance_std": 0.0019072428938922555
+      }
+    ]
+  }
+}
