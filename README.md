@@ -31,3 +31,18 @@ pip install --upgrade pip
 pip install -r requirements.txt
 python -m src.cleaning
 ```[cite: 1, 2, 4, 5, 6]
+
+---
+
+# M2 + M3: Modelado, validación cruzada agrupada y evaluación
+
+* **`src/models.py`**: catálogo de modelos (2 benchmarks `DummyClassifier` + regresión logística, árbol, Random Forest, HistGradientBoosting, KNN y SVM), cada uno dentro de un `Pipeline` con el preprocesamiento de la Fase 2. La CV es `StratifiedGroupKFold` por `name_clean`, para que una cadena no esté a la vez en entrenamiento y validación.
+* **`src/m2_benchmark.py`**: compara todos los modelos en Set A y Set B con CV de 5 folds y mide el efecto de agrupar por cadena.
+* **`src/m3_tuning.py`**: búsqueda de hiperparámetros (`RandomizedSearchCV`) de LR, RF y HGB; tabla de evolución iterativa; evaluación única en el test; Set A frente a Set B con IC 95 % (bootstrap); importancia por permutación.
+* **Resultados**: tablas en `reports/tables/`, figuras `m2_*.png` y `m3_*.png` en `reports/figures/`, y el resumen para el informe en `reports/stage2/m2_m3_resultados.md`.
+
+```bash
+python -m src.cleaning
+python -m src.m2_benchmark   # ~2 min
+python -m src.m3_tuning      # ~5 min
+```

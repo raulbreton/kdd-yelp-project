@@ -1,0 +1,9 @@
+feature_set,model,cv,accuracy_mean,roc_auc_mean
+Set A (Nuevo Negocio),Random Forest,agrupada,0.6439,0.7077
+Set A (Nuevo Negocio),Random Forest,sin agrupar,0.6491,0.7097
+Set A (Nuevo Negocio),HistGradientBoosting,agrupada,0.6550,0.7127
+Set A (Nuevo Negocio),HistGradientBoosting,sin agrupar,0.6591,0.7135
+Set B (Modelo Completo),Random Forest,agrupada,0.6624,0.7251
+Set B (Modelo Completo),Random Forest,sin agrupar,0.6664,0.7283
+Set B (Modelo Completo),HistGradientBoosting,agrupada,0.6630,0.7260
+Set B (Modelo Completo),HistGradientBoosting,sin agrupar,0.6680,0.7288
